@@ -1,4 +1,5 @@
 # Career Bridge
+# I created this project to learn the JavaScript
 
 **A full-stack career-development platform for turning a software-career goal into a practical plan.**
 
